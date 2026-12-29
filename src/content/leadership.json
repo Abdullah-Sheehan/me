@@ -1,0 +1,58 @@
+{
+  "earlier": [
+    {
+      "role": {
+        "en": "Co-founder & CTO",
+        "de": "Mitgründer & CTO"
+      },
+      "org": "Sulphuric Bench",
+      "note": {
+        "en": "EdTech startup, 2021",
+        "de": "EdTech-Start-up, 2021"
+      }
+    }
+  ],
+  "leadership": [
+    {
+      "role": {
+        "en": "Mechanical Division Lead",
+        "de": "Leiter der Mechanikabteilung"
+      },
+      "org": "Team Interplanetar",
+      "text": {
+        "en": "Leads the mechanical division of BUET's Mars rover team, from requirements to assemblies.",
+        "de": "Leitet die Mechanikabteilung des Mars-Rover-Teams der BUET, von den Anforderungen bis zu den Baugruppen."
+      }
+    },
+    {
+      "role": "Chief Executive Officer",
+      "org": "BUET Automobile Club",
+      "text": {
+        "en": "Leads the university's automobile society across powertrain and vehicle systems activity, technical events and member development.",
+        "de": "Leitet den Automobilverein der Universität: Antriebsstrang und Fahrzeugsysteme, technische Veranstaltungen und die Förderung der Mitglieder."
+      }
+    },
+    {
+      "role": "Senior Coordinator",
+      "org": {
+        "en": "ASHRAE BUET Student Chapter",
+        "de": "ASHRAE-Studierendengruppe der BUET"
+      },
+      "text": {
+        "en": "Active in the student chapter of the international society for heating, ventilation, air conditioning and refrigeration.",
+        "de": "Aktiv in der Studierendengruppe der internationalen Fachgesellschaft für Heizung, Lüftung, Klimatisierung und Kältetechnik."
+      }
+    },
+    {
+      "role": "Senior Coordinator",
+      "org": {
+        "en": "IMechE BUET Student Chapter",
+        "de": "IMechE-Studierendengruppe der BUET"
+      },
+      "text": {
+        "en": "Coordination role within the Institution of Mechanical Engineers student chapter.",
+        "de": "Koordinationsaufgaben in der Studierendengruppe der Institution of Mechanical Engineers."
+      }
+    }
+  ]
+}

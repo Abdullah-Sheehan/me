@@ -1,0 +1,137 @@
+{
+  "projects": [
+    {
+      "title": {
+        "en": "Mars Rover, Team Interplanetar",
+        "de": "Mars-Rover, Team Interplanetar"
+      },
+      "role": {
+        "en": "Mechanical Division Lead",
+        "de": "Leiter der Mechanikabteilung"
+      },
+      "art": "rover",
+      "description": {
+        "en": "Leading the mechanical subteam division for BUET's Mars rover programme. I own the mechanical design, translate system requirements into buildable mechanical assemblies and manage design iteration across the team against competition requirements.",
+        "de": "Ich leite die Mechanikabteilung des Mars-Rover-Programms der BUET. Ich verantworte die mechanische Konstruktion, übersetze Systemanforderungen in baubare Baugruppen und steuere die Konstruktionsiterationen im Team entlang der Wettbewerbsanforderungen."
+      },
+      "tags": [
+        {
+          "en": "Mechanical design",
+          "de": "Mechanische Konstruktion"
+        },
+        "SolidWorks",
+        {
+          "en": "Team leadership",
+          "de": "Teamführung"
+        },
+        {
+          "en": "Design iteration",
+          "de": "Konstruktionsiteration"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "QuakeSAVER: Drones for Earthquake Search and Rescue",
+        "de": "QuakeSAVER: Drohnen für Suche und Rettung nach Erdbeben"
+      },
+      "role": {
+        "en": "ME 366 Project · Team B2",
+        "de": "Projekt ME 366 · Team B2"
+      },
+      "art": "network",
+      "description": {
+        "en": "Two autonomous drones that fly a search pattern over a damaged area, spot targets with a camera and send their GPS positions to the rescue team.",
+        "de": "Zwei autonome Drohnen, die ein Suchmuster über einem beschädigten Gebiet fliegen, Ziele mit einer Kamera erkennen und deren GPS-Positionen an das Rettungsteam senden."
+      },
+      "tags": [
+        {
+          "en": "Autonomous UAVs",
+          "de": "Autonome UAVs"
+        },
+        "ArduPilot",
+        "Raspberry Pi",
+        {
+          "en": "Computer vision",
+          "de": "Bildverarbeitung"
+        }
+      ],
+      "caseStudy": "#case-me366"
+    }
+  ],
+  "allProjects": [
+    {
+      "title": {
+        "en": "QuakeSAVER: Drones for Earthquake Search and Rescue",
+        "de": "QuakeSAVER: Drohnen für die Suche und Rettung nach Erdbeben"
+      },
+      "category": "engineering",
+      "year": "2026",
+      "role": {
+        "en": "ME 366 Project · Team B2 · Software lead",
+        "de": "Projekt ME 366 · Team B2 · Software-Leitung"
+      },
+      "image": "images/me366-drones.jpg",
+      "alt": {
+        "en": "The two QuakeSAVER drones",
+        "de": "Die beiden QuakeSAVER-Drohnen"
+      },
+      "description": {
+        "en": "Two autonomous drones that fly a search pattern over a damaged area, spot targets with a camera and send their GPS positions to the rescue team. I led the drone software and drone-to-drone communication.",
+        "de": "Zwei autonome Drohnen fliegen ein Suchmuster über ein beschädigtes Gebiet, erkennen Ziele mit einer Kamera und senden ihre GPS-Positionen an das Rettungsteam. Ich habe die Drohnensoftware und die Kommunikation zwischen den Drohnen geleitet."
+      },
+      "tags": [
+        "Autonomous UAVs",
+        "ArduPilot",
+        "Raspberry Pi",
+        "Computer vision"
+      ],
+      "link": "#case-me366",
+      "cta": "Read the case study"
+    },
+    {
+      "title": "Mars Rover, Team Interplanetar",
+      "category": "engineering",
+      "year": {
+        "en": "Ongoing",
+        "de": "Laufend"
+      },
+      "role": {
+        "en": "Mechanical Division Lead",
+        "de": "Leiter der Mechanikabteilung"
+      },
+      "image": "images/rover.jpg",
+      "alt": {
+        "en": "The Team Interplanetar Mars rover",
+        "de": "Der Mars-Rover von Team Interplanetar"
+      },
+      "description": {
+        "en": "Leading the mechanical division of BUET's Mars rover team: mechanical design, turning system requirements into buildable assemblies and managing design iteration against competition requirements.",
+        "de": "Leitung der Mechanikabteilung des Mars-Rover-Teams der BUET: mechanische Konstruktion, Umsetzung der Systemanforderungen in baubare Baugruppen und Steuerung der Konstruktionsiterationen entlang der Wettbewerbsanforderungen."
+      },
+      "tags": [
+        "Mechanical design",
+        "SolidWorks",
+        "Team leadership",
+        "Design iteration"
+      ]
+    },
+    {
+      "title": "Sulphuric Bench",
+      "category": "earlier",
+      "year": "2021",
+      "role": {
+        "en": "Co-founder & CTO",
+        "de": "Mitgründer & CTO"
+      },
+      "description": {
+        "en": "An EdTech startup I co-founded and ran the technical side of.",
+        "de": "Ein EdTech-Start-up, das ich mitgegründet und technisch geleitet habe."
+      },
+      "tags": [
+        "EdTech",
+        "Startup"
+      ]
+    }
+  ]
+}

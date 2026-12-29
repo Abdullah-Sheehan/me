@@ -1,0 +1,62 @@
+{
+  "profile": {
+    "name": "Abdullah Ibne Nasiruddin",
+    "nickname": "Sheehan",
+    "headline": {
+      "en": "Mechanical Engineering @ BUET · Mechanical Division Lead, Team Interplanetar",
+      "de": "Maschinenbau an der BUET · Leiter der Mechanikabteilung, Team Interplanetar"
+    },
+    "tagline": {
+      "en": "Mechanical engineering student who likes designing things, building them and finding out how they work.",
+      "de": "Maschinenbaustudent, der gern Dinge entwirft, baut und herausfindet, wie sie funktionieren."
+    },
+    "roles": [
+      {
+        "en": "Engineer",
+        "de": "Ingenieur"
+      },
+      {
+        "en": "Robotics enthusiast",
+        "de": "Robotik-Begeisterter"
+      },
+      {
+        "en": "Traveler",
+        "de": "Reisender"
+      },
+      {
+        "en": "Learning enthusiast",
+        "de": "Lernbegeisterter"
+      }
+    ],
+    "photo": "profile-v4.jpg",
+    "avatar": "avatar-v4.jpg",
+    "cv": "cv.pdf",
+    "email": "abdullah.sheeehan@gmail.com",
+    "location": {
+      "en": "Dhaka, Bangladesh",
+      "de": "Dhaka, Bangladesch"
+    }
+  },
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/abdullah-sheehan"
+    },
+    {
+      "name": "WhatsApp",
+      "icon": "whatsapp",
+      "url": "https://wa.me/8801312835775"
+    },
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "https://fb.me/abdullah.sheeehan"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/_.sheehan_"
+    }
+  ]
+}

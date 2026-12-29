@@ -1,0 +1,23 @@
+rules_version = '2';
+// Firestore security rules for the portfolio. Paste this into
+// Firebase console > Firestore Database > Rules, replace YOUR_UID with your user UID, and press Publish.
+// Everyone may read the site content and photos; only your account may change them.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner() {
+      return request.auth != null && request.auth.uid == "YOUR_UID";
+    }
+    match /site/content {
+      allow read: if true;
+      allow write: if isOwner()
+        && request.resource.data.keys().hasOnly(['json', 'updated', 'by'])
+        && request.resource.data.json is string;
+    }
+    match /images/{id} {
+      allow get: if true;
+      allow list, delete: if isOwner();
+      allow create, update: if isOwner() && request.resource.data.data is string;
+    }
+    // Anything else is closed.
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "about": {
+    "paragraphs": [
+      {
+        "en": "Mechanical Engineering undergraduate at Bangladesh University of Engineering and Technology (BUET), focused on mechanical design, simulation and autonomous systems.",
+        "de": "Maschinenbaustudent an der Bangladesh University of Engineering and Technology (BUET) mit Schwerpunkt auf Konstruktion, Simulation und autonomen Systemen."
+      },
+      {
+        "en": "I lead the mechanical division of Team Interplanetar, BUET's Mars rover team, where I translate system requirements into buildable assemblies and manage design iteration against competition requirements. I also serve as CEO of BUET Automobile Club and as a Senior Coordinator with the ASHRAE and IMechE BUET student chapters.",
+        "de": "Ich leite die Mechanikabteilung von Team Interplanetar, dem Mars-Rover-Team der BUET. Dort übersetze ich Systemanforderungen in baubare Baugruppen und steuere die Konstruktionsiterationen entlang der Wettbewerbsanforderungen. Außerdem bin ich CEO des BUET Automobile Club und Senior Coordinator in den Studierendengruppen von ASHRAE und IMechE an der BUET."
+      }
+    ],
+    "glance": [
+      {
+        "k": {
+          "en": "Education",
+          "de": "Ausbildung"
+        },
+        "v": {
+          "en": "B.Sc. Mechanical Engineering, BUET",
+          "de": "B.Sc. Maschinenbau, BUET"
+        }
+      },
+      {
+        "k": {
+          "en": "Current role",
+          "de": "Aktuelle Rolle"
+        },
+        "v": {
+          "en": "Mechanical Division Lead, Team Interplanetar",
+          "de": "Leiter der Mechanikabteilung, Team Interplanetar"
+        }
+      },
+      {
+        "k": {
+          "en": "Recognition",
+          "de": "Auszeichnungen"
+        },
+        "v": {
+          "en": "Champion at BUET and 1st runner-up at MIST in national CAD competitions",
+          "de": "Sieger an der BUET und 2. Platz am MIST in nationalen CAD-Wettbewerben"
+        }
+      },
+      {
+        "k": {
+          "en": "Certification",
+          "de": "Zertifizierung"
+        },
+        "v": "Certified SolidWorks Professional (CSWP)"
+      }
+    ]
+  }
+}

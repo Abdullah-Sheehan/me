@@ -1,0 +1,48 @@
+{
+  "research": [
+    {
+      "title": {
+        "en": "Autonomous robotics",
+        "de": "Autonome Robotik"
+      },
+      "text": {
+        "en": "Robots that sense, plan and act on their own, especially teams of aerial and ground vehicles that coordinate without a central controller, as in my ME 366 project.",
+        "de": "Roboter, die selbstständig wahrnehmen, planen und handeln, besonders Teams aus Luft- und Bodenfahrzeugen, die sich ohne zentrale Steuerung koordinieren, wie in meinem Projekt ME 366."
+      },
+      "icon": "bot"
+    },
+    {
+      "title": {
+        "en": "Machine learning",
+        "de": "Maschinelles Lernen"
+      },
+      "text": {
+        "en": "Learning from data to make engineering systems smarter, from perception and decision-making in robots to predicting how designs and processes will perform.",
+        "de": "Aus Daten lernen, um technische Systeme intelligenter zu machen, von Wahrnehmung und Entscheidungen bei Robotern bis zur Vorhersage, wie Konstruktionen und Prozesse sich verhalten."
+      },
+      "icon": "brain"
+    },
+    {
+      "title": {
+        "en": "Additive manufacturing",
+        "de": "Additive Fertigung"
+      },
+      "text": {
+        "en": "How 3D printing changes what a mechanical part can be: lighter structures, fewer assembly steps and shapes that are hard or impossible to machine.",
+        "de": "Wie 3D-Druck verändert, was ein mechanisches Bauteil sein kann: leichtere Strukturen, weniger Montageschritte und Formen, die sich kaum oder gar nicht fräsen lassen."
+      },
+      "icon": "layers"
+    },
+    {
+      "title": {
+        "en": "Waste heat recovery and processing",
+        "de": "Abwärmenutzung und -verarbeitung"
+      },
+      "text": {
+        "en": "Capturing heat that engines and industrial processes throw away, and turning it back into useful energy.",
+        "de": "Wärme auffangen, die Motoren und Industrieprozesse ungenutzt abgeben, und sie wieder in nutzbare Energie umwandeln."
+      },
+      "icon": "flame"
+    }
+  ]
+}

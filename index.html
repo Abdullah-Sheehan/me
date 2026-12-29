@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdullah Ibne Nasiruddin (Sheehan) · Mechanical Engineer</title>
+    <meta name="claude:search" content="A personal portfolio website for a BUET mechanical engineering student with broad interests across robotics, design, manufacturing, thermal systems and materials. Visitors read about his projects, leadership roles, skills, achievements and education, read a case study of a multi-agent drone and ground-robot project, swipe through competition highlights, browse a separate casual page of travels and hobbies, and can send a message. Warm dark look with ember-orange accents and a light mode; a one-page engineer portfolio." />
+    <meta name="description" content="Abdullah Ibne Nasiruddin (Sheehan): Mechanical Engineering student at BUET and Mechanical Division Lead of Team Interplanetar, interested in robotics, design, additive manufacturing, thermal systems and materials." />
+    <meta name="author" content="Abdullah Ibne Nasiruddin" />
+    <meta name="theme-color" content="#120E0B" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdullah Ibne Nasiruddin · Mechanical Engineer" />
+    <meta property="og:description" content="Mechanical Engineering student at BUET. Mechanical Division Lead, Team Interplanetar. Exploring robotics, additive manufacturing, thermal systems and materials." />
+    <meta property="og:image" content="%OG_IMAGE%" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      // Pick the theme before paint: saved choice, then system preference.
+      (function () {
+        var r = document.documentElement, t = r.getAttribute('data-theme')
+        try { t = t || localStorage.getItem('theme') } catch (e) {}
+        if (!t) t = 'dark' // dark is the main look
+        r.setAttribute('data-theme', t)
+      })()
+    </script>
+    <style>
+      /* Loading screen: a running rabbit with name and tagline. Removed by src/main.jsx once the page is ready. */
+      #loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:none;background:rgb(var(--bg,18 14 11));color:rgb(var(--ink,245 245 244));transition:opacity .45s ease,visibility .45s;font-family:'Space Grotesk',Inter,system-ui,sans-serif}
+      #loader.done{opacity:0;visibility:hidden}
+      #loader .ld{text-align:center;padding:24px}
+      #loader .scene{position:relative;width:200px;height:124px;margin:0 auto 22px;overflow:hidden}
+      #loader svg{position:absolute;left:30px;top:22px;width:140px;height:92px;overflow:visible}
+      #loader .ground{position:absolute;left:0;right:0;bottom:8px;height:2px;background:repeating-linear-gradient(90deg,rgb(var(--accent,251 146 60)/.55) 0 14px,transparent 14px 26px);animation:ld-ground .45s linear infinite}
+      #loader .rb{animation:ld-hop .45s ease-in-out infinite;transform-origin:60px 60px}
+      #loader .hind{transform-origin:44px 52px;animation:ld-hind .45s ease-in-out infinite}
+      #loader .front{transform-origin:76px 54px;animation:ld-front .45s ease-in-out infinite}
+      #loader .ears{transform-origin:84px 26px;animation:ld-ears .45s ease-in-out infinite}
+      #loader .shadow{transform-origin:60px 84px;animation:ld-shadow .45s ease-in-out infinite}
+      #loader h1{margin:0;font-size:clamp(22px,4vw,30px);font-weight:700;letter-spacing:-.01em}
+      #loader p{margin:8px 0 0;font:500 13px/1.5 'JetBrains Mono',ui-monospace,monospace;color:rgb(var(--accent-ink,253 186 116))}
+      #loader .bar{width:160px;height:2px;margin:18px auto 0;border-radius:2px;background:rgb(var(--line,61 46 36));overflow:hidden}
+      #loader .bar i{display:block;height:100%;width:40%;background:rgb(var(--accent,251 146 60));animation:ld-bar 1.1s ease-in-out infinite}
+      @keyframes ld-ground{to{background-position:-26px 0}}
+      @keyframes ld-hop{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(-6deg)}}
+      @keyframes ld-hind{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(34deg)}}
+      @keyframes ld-front{0%,100%{transform:rotate(36deg)}50%{transform:rotate(-30deg)}}
+      @keyframes ld-ears{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+      @keyframes ld-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.7);opacity:.18}}
+      @keyframes ld-bar{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+      @media (prefers-reduced-motion:reduce){#loader *{animation:none!important}}
+    </style>
+  </head>
+  <body>
+    <div id="loader" role="status" aria-label="Loading">
+      <div class="ld">
+        <div class="scene" aria-hidden="true">
+          <svg viewBox="0 0 120 92">
+            <ellipse class="shadow" cx="60" cy="84" rx="30" ry="3.5" fill="rgb(var(--accent,251 146 60))" />
+            <g class="rb" fill="rgb(var(--accent,251 146 60))">
+              <g class="hind"><ellipse cx="40" cy="62" rx="15" ry="5.5" /></g>
+              <g class="ears">
+                <ellipse cx="80" cy="12" rx="3.6" ry="13" transform="rotate(-28 80 24)" opacity=".75" />
+                <ellipse cx="86" cy="12" rx="4" ry="14" transform="rotate(-14 86 25)" />
+              </g>
+              <ellipse cx="56" cy="48" rx="26" ry="15" />
+              <circle cx="85" cy="36" r="11" />
+              <circle cx="31" cy="42" r="6" fill="rgb(var(--accent-ink,253 186 116))" />
+              <circle cx="89" cy="34" r="1.8" fill="rgb(var(--bg,18 14 11))" />
+              <circle cx="95.5" cy="38.5" r="1.6" fill="rgb(var(--accent-ink,253 186 116))" />
+              <g class="front"><rect x="72" y="52" width="6" height="16" rx="3" /></g>
+            </g>
+          </svg>
+          <div class="ground"></div>
+        </div>
+        <h1>Abdullah Ibne Nasiruddin</h1>
+        <p id="loader-tag">Mechanical Engineering Undergraduate · BUET</p>
+        <div class="bar" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <script>
+      try { if (localStorage.getItem('lang') === 'de') document.getElementById('loader-tag').textContent = 'Maschinenbaustudent · BUET' } catch (e) {}
+      window.__loaderStart = Date.now()
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

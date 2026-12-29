@@ -1,0 +1,6 @@
+/* Dashboard-only styles. Colours come from the site's CSS variables in src/index.css. */
+body { background: rgb(var(--bg)); }
+.adm-input { @apply w-full rounded-lg border border-line bg-bg px-3 py-2 text-[15px] text-ink transition placeholder:text-muted/70 hover:border-accent/50 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30; }
+.adm-btn { @apply inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-line px-3 text-sm text-ink transition hover:border-accent hover:text-accent-ink disabled:opacity-40 disabled:pointer-events-none; }
+.adm-icon { @apply inline-flex h-8 w-8 items-center justify-center rounded-md text-muted transition hover:bg-accent/10 hover:text-accent-ink disabled:opacity-30 disabled:pointer-events-none; }
+.adm-lang { @apply w-8 shrink-0 pt-2 font-mono text-[11px] uppercase text-muted; }

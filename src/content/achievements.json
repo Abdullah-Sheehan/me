@@ -1,0 +1,147 @@
+{
+  "achievements": [
+    {
+      "icon": "trophy",
+      "title": {
+        "en": "Two national CAD competition awards",
+        "de": "Zwei Preise in nationalen CAD-Wettbewerben"
+      },
+      "detail": {
+        "en": "Champion, CAD Quest 3.0 at BUET; 1st runner-up, CAD Clash at MIST",
+        "de": "Sieger, CAD Quest 3.0 an der BUET; 2. Platz (1st Runner-Up), CAD Clash am MIST"
+      },
+      "year": "2026"
+    },
+    {
+      "icon": "medal",
+      "title": {
+        "en": "Division Champion and 7th nationally",
+        "de": "Divisionssieger und 7. Platz national"
+      },
+      "detail": {
+        "en": "Inter School & College Programming Contest, team event",
+        "de": "Inter School & College Programming Contest, Teamwettbewerb"
+      }
+    },
+    {
+      "icon": "code",
+      "title": {
+        "en": "Five years of competitive programming",
+        "de": "Fünf Jahre Wettbewerbsprogrammierung"
+      },
+      "detail": {
+        "en": "Through school and college, before rovers took over",
+        "de": "In Schule und College, bevor die Rover übernahmen"
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified SolidWorks Professional",
+      "short": "CSWP",
+      "issuer": "Dassault Systèmes",
+      "year": {
+        "en": "Nov 2024",
+        "de": "Nov. 2024"
+      },
+      "verifyUrl": "https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-WTVD7RHJYU",
+      "note": {
+        "en": "Advanced part, assembly and design-change modelling in SolidWorks.",
+        "de": "Fortgeschrittene Bauteil-, Baugruppen- und Änderungsmodellierung in SolidWorks."
+      }
+    },
+    {
+      "name": "Machine Learning Specialization",
+      "short": "ML",
+      "issuer": "DeepLearning.AI & Stanford Online · Coursera",
+      "year": {
+        "en": "Dec 2025",
+        "de": "Dez. 2025"
+      },
+      "verifyUrl": "https://www.coursera.org/account/accomplishments/specialization/N7VASDNV65UV",
+      "note": {
+        "en": "Andrew Ng's three-course specialization: supervised and unsupervised learning, and the basics of neural networks.",
+        "de": "Die dreiteilige Spezialisierung von Andrew Ng: überwachtes und unüberwachtes Lernen sowie die Grundlagen neuronaler Netze."
+      }
+    }
+  ],
+  "highlights": {
+    "slides": [
+      {
+        "title": {
+          "en": "1st Runner-Up, CAD Clash",
+          "de": "2. Platz (1st Runner-Up), CAD Clash"
+        },
+        "event": "MIST",
+        "year": "2026",
+        "image": "images/highlight-mist-2.jpg",
+        "ratio": "4/3",
+        "alt": {
+          "en": "Holding the 1st runner-up cheque for CAD Clash with two teammates",
+          "de": "Mit zwei Teamkollegen und dem Scheck für den 2. Platz im CAD Clash"
+        },
+        "caption": {
+          "en": "1st runner-up in the CAD Clash segment of the 1st Bangladesh Formula Student & Automotive Engineering Summit 2026.",
+          "de": "2. Platz im Segment CAD Clash beim 1st Bangladesh Formula Student & Automotive Engineering Summit 2026."
+        }
+      },
+      {
+        "title": {
+          "en": "Champion, CAD Quest 3.0",
+          "de": "Sieger, CAD Quest 3.0"
+        },
+        "event": "BUET",
+        "year": "2026",
+        "image": "images/highlight-buet-2.jpg",
+        "ratio": "16/9",
+        "alt": {
+          "en": "Receiving the CAD Quest 3.0 champion cheque and trophy with a teammate",
+          "de": "Übergabe des Siegerschecks und Pokals von CAD Quest 3.0, mit einem Teamkollegen"
+        },
+        "caption": {
+          "en": "Champion of CAD Quest 3.0, a CAD competition at BUET, with my team.",
+          "de": "Mit meinem Team Sieger von CAD Quest 3.0, einem CAD-Wettbewerb an der BUET."
+        }
+      },
+      {
+        "title": {
+          "en": "Hall Chess Champion",
+          "de": "Schachmeister der Hall"
+        },
+        "event": "Titumir Hall, BUET",
+        "year": {
+          "en": "July 2025",
+          "de": "Juli 2025"
+        },
+        "image": "images/highlight-chess.jpg",
+        "ratio": "4/3",
+        "alt": {
+          "en": "Holding the chess champion trophy with three teammates, all wearing medals",
+          "de": "Mit drei Teamkollegen und dem Schachpokal, alle mit Medaillen"
+        },
+        "caption": {
+          "en": "Team chess title at the Titumir Hall games.",
+          "de": "Mannschaftstitel im Schach bei den Spielen der Titumir Hall."
+        }
+      },
+      {
+        "title": {
+          "en": "Division Champion, 7th nationally",
+          "de": "Divisionssieger, 7. Platz national"
+        },
+        "event": "Inter School & College Programming Contest",
+        "year": "2019",
+        "image": "images/highlight-iscpc.jpg",
+        "ratio": "16/9",
+        "alt": {
+          "en": "Banner of the Inter School & College Programming Contest",
+          "de": "Banner des Inter School & College Programming Contest"
+        },
+        "caption": {
+          "en": "Team event.",
+          "de": "Teamwettbewerb."
+        }
+      }
+    ]
+  }
+}

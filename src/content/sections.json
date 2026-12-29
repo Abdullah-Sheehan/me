@@ -1,0 +1,172 @@
+{
+  "sections": {
+    "about": {
+      "label": {
+        "en": "About",
+        "de": "Über mich"
+      },
+      "title": {
+        "en": "About me",
+        "de": "Über mich"
+      }
+    },
+    "education": {
+      "label": {
+        "en": "Education",
+        "de": "Ausbildung"
+      },
+      "title": {
+        "en": "Where I studied.",
+        "de": "Wo ich studiert habe."
+      }
+    },
+    "research": {
+      "label": {
+        "en": "Research",
+        "de": "Forschung"
+      },
+      "title": {
+        "en": "Research interests",
+        "de": "Forschungsinteressen"
+      }
+    },
+    "projects": {
+      "label": {
+        "en": "Featured projects",
+        "de": "Ausgewählte Projekte"
+      },
+      "title": {
+        "en": "Selected work.",
+        "de": "Ausgewählte Arbeiten."
+      },
+      "button": {
+        "en": "See all projects",
+        "de": "Alle Projekte ansehen"
+      }
+    },
+    "projectsPage": {
+      "back": {
+        "en": "Back to projects",
+        "de": "Zurück zu den Projekten"
+      },
+      "label": {
+        "en": "Projects",
+        "de": "Projekte"
+      },
+      "title": {
+        "en": "All projects",
+        "de": "Alle Projekte"
+      },
+      "intro": {
+        "en": "All my projects and designs in one place.",
+        "de": "Alle meine Projekte und Konstruktionen an einem Ort."
+      }
+    },
+    "leadership": {
+      "label": {
+        "en": "Leadership & involvement",
+        "de": "Führung & Engagement"
+      },
+      "title": {
+        "en": "Leading teams that build things.",
+        "de": "Teams führen, die Dinge bauen."
+      },
+      "earlier": {
+        "en": "Earlier work",
+        "de": "Frühere Tätigkeit"
+      }
+    },
+    "skills": {
+      "label": {
+        "en": "Skills",
+        "de": "Kenntnisse"
+      },
+      "title": {
+        "en": "Tools I design, simulate and code with.",
+        "de": "Werkzeuge, mit denen ich konstruiere, simuliere und programmiere."
+      },
+      "button": {
+        "en": "See all skills with levels",
+        "de": "Alle Kenntnisse mit Niveau ansehen"
+      }
+    },
+    "skillsPage": {
+      "back": {
+        "en": "Back to skills",
+        "de": "Zurück zu den Kenntnissen"
+      },
+      "label": {
+        "en": "All skills",
+        "de": "Alle Kenntnisse"
+      },
+      "title": {
+        "en": "Skills and proficiency",
+        "de": "Kenntnisse und Niveau"
+      },
+      "intro": {
+        "en": "Everything I work with, grouped by area, with an honest self-assessed level.",
+        "de": "Alles, womit ich arbeite, nach Bereichen gruppiert, mit einer ehrlichen Selbsteinschätzung."
+      }
+    },
+    "achievements": {
+      "label": {
+        "en": "Achievements",
+        "de": "Erfolge"
+      },
+      "title": {
+        "en": "Competitions and wins.",
+        "de": "Wettbewerbe und Siege."
+      }
+    },
+    "highlights": {
+      "label": {
+        "en": "Competition highlights",
+        "de": "Wettbewerbs-Highlights"
+      },
+      "title": {
+        "en": "On the day.",
+        "de": "Am Wettbewerbstag."
+      }
+    },
+    "offClockPage": {
+      "label": {
+        "en": "Off the clock",
+        "de": "Freizeit"
+      },
+      "title": {
+        "en": "The stuff that isn't on the CV.",
+        "de": "Was nicht im Lebenslauf steht."
+      },
+      "travels": {
+        "en": "Travels",
+        "de": "Reisen"
+      },
+      "hobbies": {
+        "en": "Hobbies",
+        "de": "Hobbys"
+      },
+      "lines": {
+        "en": "Random lines",
+        "de": "Gedanken"
+      },
+      "favourites": {
+        "en": "Favourites",
+        "de": "Favoriten"
+      },
+      "intro": {
+        "en": "Where I've been, what I do for fun, lines I scribble down and things I can't stop recommending.",
+        "de": "Wo ich war, was mir Spaß macht, Gedanken, die ich notiere, und Dinge, die ich ständig empfehle."
+      }
+    },
+    "contact": {
+      "label": {
+        "en": "Contact",
+        "de": "Kontakt"
+      },
+      "title": {
+        "en": "Let's build something.",
+        "de": "Lass uns etwas bauen."
+      }
+    }
+  }
+}

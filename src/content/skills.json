@@ -1,0 +1,394 @@
+{
+  "levels": [
+    {
+      "id": "professional",
+      "label": {
+        "en": "Professional",
+        "de": "Professionell"
+      },
+      "text": {
+        "en": "Certified or used at a professional standard.",
+        "de": "Zertifiziert oder auf professionellem Niveau eingesetzt."
+      }
+    },
+    {
+      "id": "advanced",
+      "label": {
+        "en": "Advanced",
+        "de": "Fortgeschritten"
+      },
+      "text": {
+        "en": "Used extensively; can lead work with it.",
+        "de": "Intensiv genutzt; kann Arbeit damit leiten."
+      }
+    },
+    {
+      "id": "intermediate",
+      "label": {
+        "en": "Intermediate",
+        "de": "Mittelstufe"
+      },
+      "text": {
+        "en": "Comfortable using it on real projects.",
+        "de": "Sicher im Einsatz bei echten Projekten."
+      }
+    },
+    {
+      "id": "beginner",
+      "label": {
+        "en": "Beginner",
+        "de": "Einsteiger"
+      },
+      "text": {
+        "en": "Learning it; know the fundamentals.",
+        "de": "Im Lernen; kenne die Grundlagen."
+      }
+    },
+    {
+      "id": "native",
+      "label": {
+        "en": "Native",
+        "de": "Muttersprache"
+      },
+      "lang": true
+    },
+    {
+      "id": "fluent",
+      "label": {
+        "en": "Fluent",
+        "de": "Fließend"
+      },
+      "lang": true
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "en": "CAD & modelling",
+        "de": "CAD & Modellierung"
+      },
+      "icon": "cad",
+      "items": [
+        "SolidWorks (CSWP)",
+        "Fusion 360"
+      ]
+    },
+    {
+      "group": {
+        "en": "Numerical & simulation",
+        "de": "Numerik & Simulation"
+      },
+      "icon": "sim",
+      "items": [
+        "MATLAB",
+        "ANSYS",
+        "COMSOL Multiphysics"
+      ]
+    },
+    {
+      "group": {
+        "en": "Applied areas",
+        "de": "Anwendungsgebiete"
+      },
+      "icon": "systems",
+      "items": [
+        {
+          "en": "System-level modelling",
+          "de": "Systemmodellierung"
+        },
+        {
+          "en": "Control loop implementation",
+          "de": "Regelkreisumsetzung"
+        },
+        {
+          "en": "Multi-agent coordination",
+          "de": "Multi-Agenten-Koordination"
+        },
+        {
+          "en": "Algorithmic optimisation",
+          "de": "Algorithmische Optimierung"
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Programming (earlier)",
+        "de": "Programmierung (früher)"
+      },
+      "icon": "code",
+      "items": [
+        "Python",
+        "C",
+        "C++",
+        "Java"
+      ]
+    }
+  ],
+  "skillsFull": [
+    {
+      "group": {
+        "en": "CAD & design",
+        "de": "CAD & Konstruktion"
+      },
+      "items": [
+        {
+          "name": "SolidWorks",
+          "icon": "box",
+          "level": "professional",
+          "text": {
+            "en": "Part and assembly modelling, design changes and technical drawings. Certified SolidWorks Professional (CSWP) and awards in two national CAD competitions.",
+            "de": "Bauteil- und Baugruppenmodellierung, Konstruktionsänderungen und technische Zeichnungen. Certified SolidWorks Professional (CSWP) und Preise in zwei nationalen CAD-Wettbewerben."
+          }
+        },
+        {
+          "name": "Fusion 360",
+          "icon": "pen",
+          "level": "intermediate",
+          "text": {
+            "en": "Parametric modelling for quick concepts and design iterations.",
+            "de": "Parametrische Modellierung für schnelle Konzepte und Iterationen."
+          }
+        },
+        {
+          "name": {
+            "en": "Mechanical design",
+            "de": "Mechanische Konstruktion"
+          },
+          "icon": "cog",
+          "level": "advanced",
+          "text": {
+            "en": "Turning system requirements into buildable assemblies for the Team Interplanetar Mars rover.",
+            "de": "Systemanforderungen in baubare Baugruppen für den Mars-Rover von Team Interplanetar übersetzen."
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Simulation & analysis",
+        "de": "Simulation & Analyse"
+      },
+      "items": [
+        {
+          "name": "ANSYS",
+          "icon": "gauge",
+          "level": "intermediate",
+          "text": {
+            "en": "Finite element analysis for structural and thermal checks.",
+            "de": "Finite-Elemente-Analyse für strukturelle und thermische Nachweise."
+          }
+        },
+        {
+          "name": "COMSOL Multiphysics",
+          "icon": "atom",
+          "level": "beginner",
+          "text": {
+            "en": "Coupled multiphysics simulations.",
+            "de": "Gekoppelte Multiphysik-Simulationen."
+          }
+        },
+        {
+          "name": "MATLAB",
+          "icon": "sigma",
+          "level": "intermediate",
+          "text": {
+            "en": "Numerical modelling and simulation of engineering systems.",
+            "de": "Numerische Modellierung und Simulation technischer Systeme."
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Systems & autonomy",
+        "de": "Systeme & Autonomie"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "System-level modelling",
+            "de": "Systemmodellierung"
+          },
+          "icon": "network",
+          "level": "intermediate",
+          "text": {
+            "en": "Modelling how subsystems work together before building them.",
+            "de": "Modellieren, wie Teilsysteme zusammenwirken, bevor sie gebaut werden."
+          }
+        },
+        {
+          "name": {
+            "en": "Control loop implementation",
+            "de": "Regelkreisumsetzung"
+          },
+          "icon": "activity",
+          "level": "intermediate",
+          "text": {
+            "en": "Implementing feedback control for vehicles, as in the ME 366 multi-agent system.",
+            "de": "Regelung für Fahrzeuge umsetzen, wie im Multi-Agenten-System aus ME 366."
+          }
+        },
+        {
+          "name": {
+            "en": "Multi-agent coordination",
+            "de": "Multi-Agenten-Koordination"
+          },
+          "icon": "bot",
+          "level": "intermediate",
+          "text": {
+            "en": "Decentralised task allocation between aerial and ground robots.",
+            "de": "Dezentrale Aufgabenzuweisung zwischen Luft- und Bodenrobotern."
+          }
+        },
+        {
+          "name": {
+            "en": "Algorithmic optimisation",
+            "de": "Algorithmische Optimierung"
+          },
+          "icon": "route",
+          "level": "advanced",
+          "text": {
+            "en": "Efficient algorithms and problem solving, built over five years of competitive programming.",
+            "de": "Effiziente Algorithmen und Problemlösen, aufgebaut in fünf Jahren Wettbewerbsprogrammierung."
+          }
+        },
+        {
+          "name": {
+            "en": "Machine learning",
+            "de": "Maschinelles Lernen"
+          },
+          "icon": "brain",
+          "level": "beginner",
+          "text": {
+            "en": "Foundations from the Machine Learning Specialization; a growing research interest.",
+            "de": "Grundlagen aus der Machine Learning Specialization; ein wachsendes Forschungsinteresse."
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Programming (earlier)",
+        "de": "Programmierung (früher)"
+      },
+      "note": {
+        "en": "Used heavily for competitive programming; not my day-to-day work for the past year or two.",
+        "de": "Viel für Wettbewerbsprogrammierung genutzt; seit ein bis zwei Jahren nicht mehr mein Alltag."
+      },
+      "items": [
+        {
+          "name": "C++",
+          "icon": "code",
+          "level": "intermediate",
+          "text": {
+            "en": "Main language for five years of competitive programming.",
+            "de": "Hauptsprache in fünf Jahren Wettbewerbsprogrammierung."
+          }
+        },
+        {
+          "name": "C",
+          "icon": "code",
+          "level": "intermediate",
+          "text": {
+            "en": "Fundamentals, memory and low-level programming.",
+            "de": "Grundlagen, Speicher und hardwarenahe Programmierung."
+          }
+        },
+        {
+          "name": "Python",
+          "icon": "terminal",
+          "level": "intermediate",
+          "text": {
+            "en": "Scripting, automation and data work.",
+            "de": "Skripte, Automatisierung und Datenarbeit."
+          }
+        },
+        {
+          "name": "Java",
+          "icon": "code",
+          "level": "beginner",
+          "text": {
+            "en": "Object-oriented programming basics.",
+            "de": "Grundlagen der objektorientierten Programmierung."
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Leadership & teamwork",
+        "de": "Führung & Teamarbeit"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Team leadership",
+            "de": "Teamführung"
+          },
+          "icon": "users",
+          "level": "advanced",
+          "text": {
+            "en": "Leading the mechanical division of Team Interplanetar and BUET Automobile Club as CEO.",
+            "de": "Leitung der Mechanikabteilung von Team Interplanetar und des BUET Automobile Club als CEO."
+          }
+        },
+        {
+          "name": {
+            "en": "Project coordination",
+            "de": "Projektkoordination"
+          },
+          "icon": "clipboard",
+          "level": "advanced",
+          "text": {
+            "en": "Planning design iterations, events and deadlines across teams.",
+            "de": "Konstruktionsiterationen, Veranstaltungen und Termine über Teams hinweg planen."
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "en": "Languages",
+        "de": "Sprachen"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Bangla",
+            "de": "Bengalisch"
+          },
+          "icon": "languages",
+          "level": "native",
+          "text": {
+            "en": "Native language.",
+            "de": "Muttersprache."
+          }
+        },
+        {
+          "name": {
+            "en": "English",
+            "de": "Englisch"
+          },
+          "icon": "languages",
+          "level": "fluent",
+          "text": {
+            "en": "Fluent in speaking, writing and technical work.",
+            "de": "Fließend in Wort, Schrift und technischer Arbeit."
+          }
+        },
+        {
+          "name": {
+            "en": "German",
+            "de": "Deutsch"
+          },
+          "icon": "languages",
+          "level": "beginner",
+          "text": {
+            "en": "Currently learning; at the beginner stage.",
+            "de": "Lerne ich gerade; Anfängerstufe."
+          }
+        }
+      ]
+    }
+  ]
+}

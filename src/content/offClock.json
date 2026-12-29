@@ -1,0 +1,241 @@
+{
+  "offClock": {
+    "stories": [
+      {
+        "id": "sikkim",
+        "place": {
+          "en": "Sikkim, India",
+          "de": "Sikkim, Indien"
+        },
+        "title": {
+          "en": "Sikkim and Gangtok",
+          "de": "Sikkim und Gangtok"
+        },
+        "when": {
+          "en": "16–22 Dec 2026",
+          "de": "16.–22. Dez. 2026"
+        },
+        "highlights": [
+          {
+            "en": "First trip abroad",
+            "de": "Erste Auslandsreise"
+          },
+          {
+            "en": "First snowfall of my life, at Tsomgo Lake",
+            "de": "Erster Schneefall meines Lebens, am Tsomgo-See"
+          },
+          {
+            "en": "Glaciers on the mountains of North Sikkim",
+            "de": "Gletscher auf den Bergen von Nord-Sikkim"
+          },
+          {
+            "en": "Snowball fight in Yumthang Valley",
+            "de": "Schneeballschlacht im Yumthang-Tal"
+          },
+          {
+            "en": "−12 °C at night",
+            "de": "−12 °C in der Nacht"
+          }
+        ],
+        "photos": [
+          {
+            "src": "images/sikkim-rock.jpg",
+            "alt": {
+              "en": "Sitting on a rock in front of snow-covered mountains under a blue sky",
+              "de": "Auf einem Felsen vor schneebedeckten Bergen unter blauem Himmel"
+            },
+            "caption": {
+              "en": "Snow-covered mountains, Sikkim",
+              "de": "Schneebedeckte Berge, Sikkim"
+            }
+          },
+          {
+            "src": "images/sikkim-thumbs.jpg",
+            "alt": {
+              "en": "Giving a thumbs up in the snow with icy mountain slopes behind",
+              "de": "Daumen hoch im Schnee, dahinter vereiste Berghänge"
+            },
+            "caption": {
+              "en": "Up in the snow",
+              "de": "Oben im Schnee"
+            },
+            "portrait": true
+          },
+          {
+            "src": "images/sikkim-snowfall.jpg",
+            "alt": {
+              "en": "Standing on a mountain road while snow falls",
+              "de": "Auf einer Bergstraße im fallenden Schnee"
+            },
+            "caption": {
+              "en": "Standing in falling snow",
+              "de": "Im fallenden Schnee"
+            },
+            "portrait": true
+          },
+          {
+            "src": "images/sikkim-night.jpg",
+            "alt": {
+              "en": "Snowy mountain peaks under a starry night sky",
+              "de": "Schneebedeckte Berggipfel unter einem Sternenhimmel"
+            },
+            "caption": {
+              "en": "Snowy peaks under the stars",
+              "de": "Schneegipfel unter den Sternen"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sonargaon",
+        "place": {
+          "en": "Narayanganj, Bangladesh",
+          "de": "Narayanganj, Bangladesch"
+        },
+        "title": "Sonargaon",
+        "when": {
+          "en": "5 Dec 2026",
+          "de": "5. Dez. 2026"
+        },
+        "highlights": [
+          {
+            "en": "An old capital of Bengal, close to Dhaka",
+            "de": "Eine alte Hauptstadt Bengalens, nahe Dhaka"
+          },
+          {
+            "en": "Panam City, a street of 19th-century merchant houses",
+            "de": "Panam City, eine Straße mit Kaufmannshäusern aus dem 19. Jahrhundert"
+          },
+          {
+            "en": "The Folk Art and Crafts Museum, founded by Zainul Abedin",
+            "de": "Das Volkskunst- und Handwerksmuseum, gegründet von Zainul Abedin"
+          }
+        ]
+      }
+    ],
+    "hobbies": [
+      {
+        "name": {
+          "en": "Tinkering",
+          "de": "Tüfteln"
+        }
+      },
+      {
+        "name": {
+          "en": "Car spotting",
+          "de": "Autos beobachten"
+        }
+      },
+      {
+        "name": {
+          "en": "Long walks at late night",
+          "de": "Lange Spaziergänge spät in der Nacht"
+        }
+      }
+    ],
+    "lines": [
+      {
+        "text": "It does not do to dwell on dreams and forget to live, remember that.",
+        "by": "Albus Dumbledore"
+      }
+    ],
+    "favourites": [
+      {
+        "kind": {
+          "en": "Books",
+          "de": "Bücher"
+        },
+        "icon": "book",
+        "items": [
+          {
+            "title": "3 A.M. series",
+            "by": "Nick Pirog",
+            "url": "https://www.goodreads.com/search?q=Nick+Pirog+3+a.m.",
+            "cta": "Find the book"
+          },
+          {
+            "title": "The Invisible Man",
+            "by": "H. G. Wells",
+            "url": "https://www.gutenberg.org/ebooks/5230",
+            "cta": "Read free"
+          }
+        ]
+      },
+      {
+        "kind": {
+          "en": "Films & series",
+          "de": "Filme & Serien"
+        },
+        "icon": "film",
+        "items": [
+          {
+            "title": "The Prestige",
+            "by": "Film · 2006",
+            "url": "https://www.imdb.com/title/tt0482571/",
+            "cta": "View on IMDb"
+          },
+          {
+            "title": "Dark",
+            "by": {
+              "en": "Series · 2017–2020",
+              "de": "Serie · 2017–2020"
+            },
+            "url": "https://www.imdb.com/title/tt5753856/",
+            "cta": "View on IMDb"
+          },
+          {
+            "title": "Interstellar",
+            "by": "Film · 2014",
+            "url": "https://www.imdb.com/title/tt0816692/",
+            "cta": "View on IMDb"
+          },
+          {
+            "title": "Inception",
+            "by": "Film · 2010",
+            "url": "https://www.imdb.com/title/tt1375666/",
+            "cta": "View on IMDb"
+          }
+        ]
+      },
+      {
+        "kind": {
+          "en": "Music",
+          "de": "Musik"
+        },
+        "icon": "music",
+        "items": [
+          {
+            "title": "Fix You",
+            "by": "Coldplay",
+            "url": "https://open.spotify.com/search/Fix%20You%20Coldplay",
+            "cta": "Listen on Spotify"
+          },
+          {
+            "title": "Moho",
+            "by": "Aftermath",
+            "url": "https://open.spotify.com/search/Moho%20Aftermath",
+            "cta": "Listen on Spotify"
+          },
+          {
+            "title": "About You",
+            "by": "The 1975",
+            "url": "https://open.spotify.com/search/About%20You%20The%201975",
+            "cta": "Listen on Spotify"
+          },
+          {
+            "title": "Omil",
+            "by": "Kaaktaal",
+            "url": "https://open.spotify.com/search/Omil%20Kaaktaal",
+            "cta": "Listen on Spotify"
+          },
+          {
+            "title": "Ei Bidaye",
+            "by": "Artcell",
+            "url": "https://open.spotify.com/search/Ei%20Bidaye%20Artcell",
+            "cta": "Listen on Spotify"
+          }
+        ]
+      }
+    ]
+  }
+}

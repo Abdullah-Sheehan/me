@@ -1,0 +1,76 @@
+{
+  "nav": [
+    {
+      "id": "about",
+      "label": {
+        "en": "About me",
+        "de": "Über mich"
+      },
+      "icon": "about"
+    },
+    {
+      "id": "education",
+      "label": {
+        "en": "Education",
+        "de": "Ausbildung"
+      },
+      "icon": "education"
+    },
+    {
+      "id": "research",
+      "label": {
+        "en": "Research",
+        "de": "Forschung"
+      },
+      "icon": "research"
+    },
+    {
+      "id": "projects",
+      "label": {
+        "en": "Projects",
+        "de": "Projekte"
+      },
+      "icon": "projects"
+    },
+    {
+      "id": "leadership",
+      "label": {
+        "en": "Leadership",
+        "de": "Führung"
+      },
+      "icon": "leadership"
+    },
+    {
+      "id": "skills",
+      "label": {
+        "en": "Skills",
+        "de": "Kenntnisse"
+      },
+      "icon": "skills"
+    },
+    {
+      "id": "achievements",
+      "label": {
+        "en": "Achievements",
+        "de": "Erfolge"
+      },
+      "icon": "achievements"
+    },
+    {
+      "id": "off-the-clock",
+      "label": {
+        "en": "Off the clock",
+        "de": "Freizeit"
+      },
+      "icon": "life"
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Contact",
+        "de": "Kontakt"
+      },
+      "icon": "contact"
+    }
+  ]
+}

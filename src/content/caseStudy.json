@@ -1,0 +1,307 @@
+{
+  "caseStudy": {
+    "id": "case-me366",
+    "course": "ME 366",
+    "title": {
+      "en": "QuakeSAVER: Autonomous Dual-UAV Reconnaissance for Post-Earthquake Search and Rescue",
+      "de": "QuakeSAVER: Autonome Aufklärung mit zwei UAVs für Suche und Rettung nach Erdbeben"
+    },
+    "summary": {
+      "en": "Two small drones fly their own search pattern over a damaged area, spot targets with an onboard camera and send their GPS positions back to the rescue team. It is the aerial half of a four-robot UAV/UGV system for earthquake response in Bangladesh, built alongside the ground robots of a partner team.",
+      "de": "Zwei kleine Drohnen fliegen selbstständig ein Suchmuster über einem beschädigten Gebiet, erkennen Ziele mit einer Bordkamera und senden deren GPS-Positionen an das Rettungsteam. Es ist die Lufthälfte eines UAV/UGV-Systems aus vier Robotern für den Erdbebeneinsatz in Bangladesch, entstanden zusammen mit den Bodenrobotern eines Partnerteams."
+    },
+    "repo": "https://github.com/Abdullah-Sheehan/QuakeSaver-UAV",
+    "meta": [
+      {
+        "k": {
+          "en": "Course",
+          "de": "Kurs"
+        },
+        "v": "ME 366, BUET · Team B2 · 2026"
+      },
+      {
+        "k": {
+          "en": "My role",
+          "de": "Meine Rolle"
+        },
+        "v": {
+          "en": "Software lead: drone software and drone-to-drone communication",
+          "de": "Software-Leitung: Drohnensoftware und Kommunikation zwischen den Drohnen"
+        }
+      },
+      {
+        "k": {
+          "en": "Supervisors",
+          "de": "Betreuer"
+        },
+        "v": "Dr. Kazi Arafat Rahman, Md. Moyeenul Hossain Ratul, Kazi Tawseef Rahman, Rafiul Haq"
+      },
+      {
+        "k": {
+          "en": "Stack",
+          "de": "Technik"
+        },
+        "v": "Pixhawk 2.4.8 · ArduPilot · Raspberry Pi · Python"
+      }
+    ],
+    "sections": [
+      {
+        "id": "problem",
+        "title": {
+          "en": "The problem",
+          "de": "Das Problem"
+        },
+        "body": [
+          {
+            "en": "After an earthquake, rescue teams lose time finding where people are trapped. Roads are blocked, buildings are unsafe to enter and the damaged area is too large to search on foot.",
+            "de": "Nach einem Erdbeben verlieren Rettungsteams Zeit bei der Suche nach Verschütteten. Straßen sind blockiert, Gebäude sind zu gefährlich zum Betreten und das Gebiet ist zu groß, um es zu Fuß abzusuchen."
+          },
+          {
+            "en": "QuakeSAVER answers the first question rescuers ask: where should we look? Two drones survey the area on their own and report the positions of what they find, so ground teams can go straight there.",
+            "de": "QuakeSAVER beantwortet die erste Frage der Retter: Wo sollen wir suchen? Zwei Drohnen erkunden das Gebiet selbstständig und melden die Positionen ihrer Funde, damit Bodenteams direkt dorthin gehen können."
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "title": {
+          "en": "My role",
+          "de": "Meine Rolle"
+        },
+        "body": [
+          {
+            "en": "I led the software side of QuakeSAVER as one of four students in Team B2, working on it hands-on and overseeing how it came together.",
+            "de": "Als einer der vier Studierenden in Team B2 habe ich die Softwareseite von QuakeSAVER geleitet: selbst daran gearbeitet und das Zusammenspiel verantwortet."
+          },
+          {
+            "en": "That covered the drone software and the communication between the two drones: sending and receiving data reliably between the scout and the relay, and on to the base station. I also tuned the GPS data so that the target positions the drones reported were accurate enough to act on.",
+            "de": "Dazu gehörten die Drohnensoftware und die Kommunikation zwischen den beiden Drohnen: Daten zuverlässig zwischen Scout und Relay und weiter zur Basisstation senden und empfangen. Außerdem habe ich die GPS-Daten abgestimmt, damit die gemeldeten Zielpositionen genau genug für einen Einsatz waren."
+          },
+          {
+            "en": "Alongside this, I worked with the partner team on the ground robots.",
+            "de": "Daneben habe ich mit dem Partnerteam an den Bodenrobotern gearbeitet."
+          }
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": {
+          "en": "System architecture",
+          "de": "Systemarchitektur"
+        },
+        "list": [
+          {
+            "en": "Pixhawk 2.4.8 flight controller running ArduPilot, with GPS, compass, ESCs and motors.",
+            "de": "Flugsteuerung Pixhawk 2.4.8 mit ArduPilot, dazu GPS, Kompass, Regler und Motoren."
+          },
+          {
+            "en": "A separate Raspberry Pi with a Pi Camera Module 3 does the detection, so the Pixhawk only flies.",
+            "de": "Ein separater Raspberry Pi mit Pi Camera Module 3 übernimmt die Erkennung, damit der Pixhawk nur fliegt."
+          },
+          {
+            "en": "A telemetry radio links each drone to a base station laptop.",
+            "de": "Ein Telemetriefunk verbindet jede Drohne mit einem Laptop als Basisstation."
+          },
+          {
+            "en": "A battery and power module feed the whole airframe.",
+            "de": "Akku und Stromversorgungsmodul versorgen den gesamten Rahmen."
+          }
+        ],
+        "body": [
+          {
+            "en": "The full ME 366 system adds two ground robots, built by a partner team: one maps and navigates GPS-denied rubble with LiDAR, the other detects people. I worked on both sides. This page covers the drones in detail.",
+            "de": "Das gesamte ME-366-System ergänzt zwei Bodenroboter, gebaut von einem Partnerteam: einer kartiert Trümmerfelder ohne GPS mit LiDAR und navigiert darin, der andere erkennt Menschen. Ich habe an beiden Seiten mitgearbeitet. Diese Seite beschreibt die Drohnen im Detail."
+          }
+        ],
+        "diagram": true
+      },
+      {
+        "id": "approach",
+        "title": {
+          "en": "How it flies",
+          "de": "So fliegt sie"
+        },
+        "list": [
+          {
+            "en": "The mission is uploaded from a Python script.",
+            "de": "Die Mission wird per Python-Skript hochgeladen."
+          },
+          {
+            "en": "The drone takes off in GUIDED mode and flies the mission in AUTO.",
+            "de": "Die Drohne startet im Modus GUIDED und fliegt die Mission in AUTO."
+          },
+          {
+            "en": "It flies its own zigzag search pattern, with the path spacing set from the camera's view angle.",
+            "de": "Sie fliegt selbstständig ein Zickzack-Suchmuster; der Bahnabstand ergibt sich aus dem Bildwinkel der Kamera."
+          },
+          {
+            "en": "It flies low, about 4 to 5 m, so targets stay readable.",
+            "de": "Sie fliegt niedrig, etwa 4 bis 5 m, damit Ziele lesbar bleiben."
+          },
+          {
+            "en": "Failsafes watch battery, GPS and tilt, and bring the drone home if something fails.",
+            "de": "Failsafes überwachen Akku, GPS und Neigung und holen die Drohne zurück, wenn etwas ausfällt."
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "title": {
+          "en": "Results",
+          "de": "Ergebnisse"
+        },
+        "list": [
+          {
+            "en": "Detected the GPS coordinates of entry points using the Pi camera.",
+            "de": "Die GPS-Koordinaten von Zugangspunkten wurden mit der Pi-Kamera erkannt."
+          },
+          {
+            "en": "Sent the data on to the relay drone (UAV2).",
+            "de": "Die Daten wurden an die Relay-Drohne (UAV2) weitergeleitet."
+          }
+        ],
+        "image": {
+          "src": "images/me366-detection.jpg",
+          "alt": {
+            "en": "Detection output: live camera view of a marker with telemetry and mission controls",
+            "de": "Erkennungsausgabe: Live-Kamerabild einer Markierung mit Telemetrie und Missionssteuerung"
+          }
+        }
+      },
+      {
+        "id": "applications",
+        "title": {
+          "en": "Applications",
+          "de": "Anwendungen"
+        },
+        "list": [
+          {
+            "en": "Finding trapped people after a quake.",
+            "de": "Verschüttete Menschen nach einem Beben finden."
+          },
+          {
+            "en": "Checking collapsed buildings safely.",
+            "de": "Eingestürzte Gebäude sicher überprüfen."
+          },
+          {
+            "en": "Quick damage surveys of roads and bridges.",
+            "de": "Schnelle Schadenserfassung an Straßen und Brücken."
+          }
+        ]
+      },
+      {
+        "id": "future",
+        "title": {
+          "en": "Next steps",
+          "de": "Nächste Schritte"
+        },
+        "list": [
+          {
+            "en": "Tighter integration between the drones and the ground robots.",
+            "de": "Engere Verknüpfung von Drohnen und Bodenrobotern."
+          },
+          {
+            "en": "Detecting people directly from the drones, not just markers.",
+            "de": "Menschen direkt aus der Luft erkennen, nicht nur Markierungen."
+          }
+        ]
+      },
+      {
+        "id": "learnings",
+        "title": {
+          "en": "What I learned",
+          "de": "Was ich gelernt habe"
+        },
+        "list": [
+          {
+            "en": "A target is only useful once its position reaches the team: a dependable drone-to-drone link mattered as much as the autonomy itself.",
+            "de": "Ein Ziel nützt erst, wenn seine Position beim Team ankommt: Eine verlässliche Verbindung zwischen den Drohnen war so wichtig wie die Autonomie selbst."
+          },
+          {
+            "en": "Raw GPS is noisy. Tuning and checking it was essential before the coordinates could be trusted for a rescue.",
+            "de": "Rohe GPS-Daten sind verrauscht. Sie abzustimmen und zu prüfen war nötig, bevor man den Koordinaten bei einer Rettung trauen konnte."
+          },
+          {
+            "en": "Splitting the work, with detection on the Raspberry Pi and flight on the Pixhawk, made the system easier to debug and safer to fly.",
+            "de": "Die Aufteilung, Erkennung auf dem Raspberry Pi und Flug auf dem Pixhawk, machte das System leichter zu debuggen und sicherer im Flug."
+          },
+          {
+            "en": "Overseeing the software taught me to agree on clear interfaces early, so that flight code, communication and detection could be built in parallel and integrated cleanly.",
+            "de": "Die Softwareleitung hat mir gezeigt, Schnittstellen früh klar festzulegen, damit Flugsoftware, Kommunikation und Erkennung parallel entstehen und sauber zusammengeführt werden konnten."
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "E00JCH3LPDw",
+        "title": {
+          "en": "UAV demo",
+          "de": "UAV-Demo"
+        }
+      }
+    ],
+    "report": {
+      "title": {
+        "en": "QuakeSAVER project report",
+        "de": "QuakeSAVER-Projektbericht"
+      },
+      "pdf": "",
+      "url": "https://drive.google.com/file/d/12JMGtlmTxJzVg9P5uhc803jLV-6oVD3d/view"
+    },
+    "poster": {
+      "title": {
+        "en": "QuakeSAVER poster",
+        "de": "QuakeSAVER-Poster"
+      },
+      "image": "images/me366-poster.jpg",
+      "pdf": ""
+    },
+    "team": {
+      "src": "images/me366-team.jpg",
+      "alt": {
+        "en": "Team B2 holding both QuakeSAVER drones and the project poster at the Department of Mechanical Engineering, BUET",
+        "de": "Team B2 mit beiden QuakeSAVER-Drohnen und dem Projektposter am Department of Mechanical Engineering der BUET"
+      },
+      "caption": {
+        "en": "Team B2 with both QuakeSAVER drones and the poster at the Department of Mechanical Engineering, BUET. From left: Oindrila Debnath, Sharia Mehedi, Mohammad Ayman Asif and me, Abdullah Ibne Nasiruddin.",
+        "de": "Team B2 mit beiden QuakeSAVER-Drohnen und dem Poster am Department of Mechanical Engineering der BUET. Von links: Oindrila Debnath, Sharia Mehedi, Mohammad Ayman Asif und ich, Abdullah Ibne Nasiruddin."
+      }
+    },
+    "gallery": [
+      {
+        "src": "images/me366-system.jpg",
+        "alt": {
+          "en": "Both QuakeSAVER drones with the two ground robots on a desk",
+          "de": "Beide QuakeSAVER-Drohnen mit den zwei Bodenrobotern auf einem Tisch"
+        },
+        "caption": {
+          "en": "The full ME 366 system: both drones with the two ground robots.",
+          "de": "Das gesamte ME-366-System: beide Drohnen mit den zwei Bodenrobotern."
+        }
+      },
+      {
+        "src": "images/me366-drones.jpg",
+        "alt": {
+          "en": "The two QuakeSAVER quadcopters side by side",
+          "de": "Die zwei QuakeSAVER-Quadrocopter nebeneinander"
+        },
+        "caption": {
+          "en": "The two QuakeSAVER drones, scout and relay.",
+          "de": "Die zwei QuakeSAVER-Drohnen, Scout und Relay."
+        }
+      },
+      {
+        "src": "images/me366-build.jpg",
+        "alt": {
+          "en": "Pixhawk 2.4.8 flight controller and M8N GPS module on an S500 frame",
+          "de": "Flugsteuerung Pixhawk 2.4.8 und GPS-Modul M8N auf einem S500-Rahmen"
+        },
+        "caption": {
+          "en": "During the build: Pixhawk 2.4.8 and M8N GPS on the S500 frame.",
+          "de": "Beim Bau: Pixhawk 2.4.8 und M8N-GPS auf dem S500-Rahmen."
+        }
+      }
+    ]
+  }
+}
